@@ -1,0 +1,7 @@
+# Large source data and local dependencies
+rheinland-pfalz-latest-free.shp.zip
+gis_osm_roads_free_1.*
+vendor/
+mainz_speed_map.html
+.DS_Store
+
